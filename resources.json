@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "categories": [
+    "computer-science",
+    "web-development",
+    "backend-systems",
+    "data-ml",
+    "practice",
+    "books",
+    "deployment",
+    "tools"
+  ],
+  "resources": [
+    {
+      "name": "CS50",
+      "url": "https://cs50.harvard.edu/x/",
+      "category": "computer-science",
+      "goals": ["learn-programming", "computer-science-foundations"],
+      "access": "free course materials; certificate terms depend on platform",
+      "best_for": "first rigorous introduction to programming and computer science",
+      "notes": "High-quality but challenging for absolute beginners. Doing the problem sets matters more than watching lectures."
+    },
+    {
+      "name": "Python for Everybody",
+      "url": "https://www.py4e.com/",
+      "category": "computer-science",
+      "goals": ["learn-programming", "python"],
+      "access": "free online materials",
+      "best_for": "gentle first exposure to Python",
+      "notes": "A softer on-ramp than CS50, especially for learners who want practical Python quickly."
+    },
+    {
+      "name": "MIT OpenCourseWare",
+      "url": "https://ocw.mit.edu/",
+      "category": "computer-science",
+      "goals": ["computer-science-foundations", "mathematics", "engineering-depth"],
+      "access": "free course materials",
+      "best_for": "university-level depth with real assignments and exams",
+      "notes": "Powerful but self-directed. Choose a specific course rather than browsing endlessly."
+    },
+    {
+      "name": "OSSU Computer Science",
+      "url": "https://github.com/ossu/computer-science",
+      "category": "computer-science",
+      "goals": ["computer-science-foundations", "long-term-curriculum"],
+      "access": "free curriculum using mostly free courses",
+      "best_for": "multi-year structured self-study",
+      "notes": "Ambitious and rigorous. Progress should be measured in completed assignments and projects."
+    },
+    {
+      "name": "The Odin Project",
+      "url": "https://www.theodinproject.com/",
+      "category": "web-development",
+      "goals": ["web-development", "portfolio-projects"],
+      "access": "free",
+      "best_for": "project-heavy full-stack learning",
+      "notes": "Strong because it requires reading documentation and building independently. Less guided than some learners expect."
+    },
+    {
+      "name": "freeCodeCamp",
+      "url": "https://www.freecodecamp.org/",
+      "category": "web-development",
+      "goals": ["web-development", "structured-practice", "certifications"],
+      "access": "free",
+      "best_for": "high-volume structured exercises",
+      "notes": "Useful for repetition and momentum. Certifications should be paired with independent projects."
+    },
+    {
+      "name": "Full Stack Open",
+      "url": "https://fullstackopen.com/en/",
+      "category": "web-development",
+      "goals": ["react", "node", "testing", "deployment"],
+      "access": "free",
+      "best_for": "modern full-stack JavaScript practice",
+      "notes": "Dense and practical. Best after basic JavaScript comfort."
+    },
+    {
+      "name": "MDN Web Docs",
+      "url": "https://developer.mozilla.org/",
+      "category": "web-development",
+      "goals": ["html", "css", "javascript", "web-apis"],
+      "access": "free",
+      "best_for": "authoritative web reference",
+      "notes": "Use constantly while building. It is a reference, not a linear curriculum."
+    },
+    {
+      "name": "MIT Missing Semester",
+      "url": "https://missing.csail.mit.edu/",
+      "category": "tools",
+      "goals": ["command-line", "git", "debugging", "automation"],
+      "access": "free",
+      "best_for": "practical computing tools most degree programs skip",
+      "notes": "Very high signal for programmers who already know basic coding."
+    },
+    {
+      "name": "Designing Data-Intensive Applications",
+      "url": "https://dataintensive.net/",
+      "category": "backend-systems",
+      "goals": ["data-systems", "distributed-systems", "backend-depth"],
+      "access": "not generally free as a complete book",
+      "best_for": "deep understanding of storage, replication, consistency, and stream systems",
+      "notes": "Included because it is a major reference, but use a library or purchase rather than unauthorized copies."
+    },
+    {
+      "name": "PostgreSQL Documentation",
+      "url": "https://www.postgresql.org/docs/",
+      "category": "backend-systems",
+      "goals": ["sql", "databases", "backend-development"],
+      "access": "free",
+      "best_for": "authoritative database reference",
+      "notes": "Dense but reliable. Pair with a real schema and queries."
+    },
+    {
+      "name": "Docker Getting Started",
+      "url": "https://docs.docker.com/get-started/",
+      "category": "backend-systems",
+      "goals": ["containers", "deployment", "developer-tooling"],
+      "access": "free documentation",
+      "best_for": "official introduction to containers",
+      "notes": "Do the exercises. Copying compose files without understanding images and volumes is not enough."
+    },
+    {
+      "name": "Kubernetes Documentation",
+      "url": "https://kubernetes.io/docs/home/",
+      "category": "backend-systems",
+      "goals": ["container-orchestration", "production-systems"],
+      "access": "free documentation",
+      "best_for": "learning Kubernetes concepts and APIs",
+      "notes": "Learn containers, networking, and processes first. Kubernetes is not a beginner deployment requirement."
+    },
+    {
+      "name": "Kaggle Learn",
+      "url": "https://www.kaggle.com/learn",
+      "category": "data-ml",
+      "goals": ["pandas", "machine-learning", "sql", "visualization"],
+      "access": "free",
+      "best_for": "short hands-on introductions",
+      "notes": "Useful for momentum but too shallow as a complete ML education."
+    },
+    {
+      "name": "fast.ai",
+      "url": "https://www.fast.ai/",
+      "category": "data-ml",
+      "goals": ["deep-learning", "practical-ml"],
+      "access": "free course materials",
+      "best_for": "top-down practical deep learning",
+      "notes": "Excellent when you implement along. Pair with mathematical depth when needed."
+    },
+    {
+      "name": "Stanford CS229",
+      "url": "https://cs229.stanford.edu/",
+      "category": "data-ml",
+      "goals": ["machine-learning-theory", "mathematical-ml"],
+      "access": "free public course materials",
+      "best_for": "mathematical machine learning foundations",
+      "notes": "Rigorous. Best after basic linear algebra, probability, and Python."
+    },
+    {
+      "name": "Dive into Deep Learning",
+      "url": "https://d2l.ai/",
+      "category": "books",
+      "goals": ["deep-learning", "machine-learning"],
+      "access": "free online book",
+      "best_for": "code-forward deep learning explanations",
+      "notes": "Broad and interactive. Use chapter exercises rather than passive reading."
+    },
+    {
+      "name": "Pro Git",
+      "url": "https://git-scm.com/book/en/v2",
+      "category": "books",
+      "goals": ["git", "version-control"],
+      "access": "free online book",
+      "best_for": "practical and conceptual git understanding",
+      "notes": "Read the early chapters first and use the rest as a reference."
+    },
+    {
+      "name": "Crafting Interpreters",
+      "url": "https://craftinginterpreters.com/",
+      "category": "books",
+      "goals": ["programming-languages", "interpreters", "computer-science"],
+      "access": "free online book",
+      "best_for": "building language implementations",
+      "notes": "A serious project book. Type the code and finish the interpreters rather than only reading."
+    },
+    {
+      "name": "Exercism",
+      "url": "https://exercism.org/",
+      "category": "practice",
+      "goals": ["language-fluency", "deliberate-practice"],
+      "access": "free",
+      "best_for": "small exercises and feedback across many languages",
+      "notes": "Excellent for fluency. Mentoring availability can vary by track."
+    },
+    {
+      "name": "LeetCode",
+      "url": "https://leetcode.com/",
+      "category": "practice",
+      "goals": ["algorithms", "interview-practice"],
+      "access": "partly free",
+      "best_for": "interview-style algorithm practice",
+      "notes": "Important for many hiring loops but not a complete measure of engineering ability. Some features require payment."
+    },
+    {
+      "name": "NeetCode",
+      "url": "https://neetcode.io/",
+      "category": "practice",
+      "goals": ["algorithms", "interview-practice"],
+      "access": "free core content",
+      "best_for": "curated interview problem sequences",
+      "notes": "A useful way to avoid random problem selection."
+    },
+    {
+      "name": "GitHub Pages",
+      "url": "https://pages.github.com/",
+      "category": "deployment",
+      "goals": ["static-hosting", "portfolio", "documentation"],
+      "access": "free tier",
+      "best_for": "static sites connected to GitHub repositories",
+      "notes": "Static only. Verify current Pages limits for heavy usage."
+    },
+    {
+      "name": "Cloudflare Workers",
+      "url": "https://workers.cloudflare.com/",
+      "category": "deployment",
+      "goals": ["serverless", "edge-compute", "small-apis"],
+      "access": "free tier",
+      "best_for": "small distributed APIs and request transformations",
+      "notes": "Not a traditional long-running server model. Verify current request and CPU limits."
+    },
+    {
+      "name": "Supabase",
+      "url": "https://supabase.com/",
+      "category": "deployment",
+      "goals": ["postgres", "authentication", "prototypes"],
+      "access": "free tier",
+      "best_for": "quick prototypes needing Postgres and auth",
+      "notes": "Review current inactivity, storage, and usage rules before depending on a free project."
+    },
+    {
+      "name": "DevDocs",
+      "url": "https://devdocs.io/",
+      "category": "tools",
+      "goals": ["documentation", "reference"],
+      "access": "free",
+      "best_for": "fast searchable API documentation",
+      "notes": "Especially useful when switching across languages and frameworks."
+    },
+    {
+      "name": "regex101",
+      "url": "https://regex101.com/",
+      "category": "tools",
+      "goals": ["regular-expressions", "debugging"],
+      "access": "free",
+      "best_for": "building and testing regular expressions interactively",
+      "notes": "Use the explanation panel rather than copying expressions blindly."
+    }
+  ]
+}

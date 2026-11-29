@@ -1,46 +1,14 @@
 # dev-resources
-> Free developer resources — courses, tools, APIs, books, icons
-Maintained by aixisstudio. Related: Snitch (open-source app firewall). https://github.com/aixisstudio/dev-resources
 
-## 🎓 Learn to Code (Free)
+A curated map of free developer resources organized by learning goal.
 
-| Resource | Focus |
-|---|---|
-| [freeCodeCamp](https://www.freecodecamp.org/) | Full curriculum, certs, 400h+ |
-| [The Odin Project](https://www.theodinproject.com/) | Full-stack web path |
-| [CS50](https://cs50.harvard.edu/) | Harvard's intro CS |
-| [Exercism](https://exercism.org/) | Mentored exercises, 60+ languages |
-| [MOOC.fi](https://www.mooc.fi/en/) | University of Helsinki CS courses |
+Important files:
 
-## 🧩 Practice & Challenges
+- README.md: goal-oriented resource tables with honest notes
+- paths/learning-paths.md: sequenced paths for web development, CS, backend, ML, and tooling
+- free-books.md: legally free programming and systems books
+- free-tiers.md: deployment free tiers and cautions
+- resources.json: machine-readable catalog
+- scripts/validate_resources.py: structural validator for the catalog
 
-| Resource | Focus |
-|---|---|
-| [LeetCode](https://leetcode.com/) | Interview problems |
-| [Codewars](https://www.codewars.com/) | Kata challenges |
-| [Advent of Code](https://adventofcode.com/) | December puzzle tradition |
-| [Project Euler](https://projecteuler.net/) | Math + programming |
-| [HackerRank](https://www.hackerrank.com/) | Skill tracks & certs |
-
-## 📚 Books & Reading
-
-| Resource | Focus |
-|---|---|
-| [free-programming-books](https://github.com/EbookFoundation/free-programming-books) | The 350k★ list |
-| [CS Books Archive](https://github.com/ryanfox1985/books) | Curated CS texts |
-| [Designing Data-Intensive Apps](https://dataintensive.net/) | The DDIA reference |
-
-## 🔌 APIs & Data
-
-| Resource | Focus |
-|---|---|
-| [public-apis](https://github.com/public-apis/public-apis) | Free API directory |
-| [JSONPlaceholder](https://jsonplaceholder.typicode.com/) | Fake REST API for prototyping |
-| [httpbin](https://httpbin.org/) | HTTP echo & testing |
-
-## 🎨 Design & Icons
-
-| Resource | Focus |
-|---|---|
-| [Lucide](https://lucide.dev/) | Beautiful open-source icons |
-| [shields.io](https://shields.io/) | README badges as a 
+The repository favors specific guidance over indiscriminate link collection.
