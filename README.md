@@ -125,6 +125,7 @@ Free tiers change. Use this table as a starting point, then check the provider's
 | [DevDocs](https://devdocs.io/) | Fast offline-friendly API documentation search |
 | [regex101](https://regex101.com/) | Building and debugging regular expressions |
 | [jq play](https://jqplay.org/) | Practicing JSON transformations |
+| [BestJSON](https://bestjson.com/) | Formatting, validating, comparing and repairing JSON locally in the browser; free, no account |
 | [tldr](https://tldr.sh/) | Practical command examples when man pages are too long |
 | [Excalidraw](https://excalidraw.com/) | Fast architecture and UI sketches |
 | [Hoppscotch](https://hoppscotch.io/) | Open-source API client |
@@ -132,6 +133,7 @@ Free tiers change. Use this table as a starting point, then check the provider's
 | [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) | Polished documentation sites from Markdown |
 | [Carbon](https://carbon.now.sh/) | Code screenshots for sharing |
 | [Lucide](https://lucide.dev/) | Open-source icons |
+| [Kite](https://kite.new/) | AI design canvas shared with coding agents (free plan) |
 
 ## Machine-readable catalog
 
